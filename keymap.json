@@ -1,0 +1,10 @@
+// Zed keymap. Docs: https://zed.dev/docs/key-bindings
+// base_keymap is "VSCode" (see settings.json); add custom bindings below.
+[
+  {
+    "context": "Workspace",
+    "bindings": {
+      "ctrl-`": "terminal_panel::Toggle"
+    }
+  }
+]

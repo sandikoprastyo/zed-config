@@ -1,0 +1,128 @@
+// Zed settings
+//
+// For information on how to configure Zed, see the Zed
+// documentation: https://zed.dev/docs/configuring-zed
+//
+// To see all of Zed's default settings without changing your
+// custom settings, run `zed: open default settings` from the
+// command palette (cmd-shift-p / ctrl-shift-p)
+{
+  "document_symbols": "on",
+  "document_folding_ranges": "on",
+  "semantic_tokens": "full",
+  "instrumentation": {
+    "performance_profiler": {
+      "enabled": true
+    }
+  },
+  "proxy": "",
+  "cli_default_open_behavior": "existing_window",
+  "reduce_motion": "on",
+  "unnecessary_code_fade": 0.6,
+  "minimum_contrast_for_highlights": 3.0,
+  "icon_theme": {
+    "mode": "light",
+    "light": "Material Icon Theme",
+    "dark": "Material Icon Theme"
+  },
+  "project_panel": {
+    "dock": "left"
+  },
+  "outline_panel": {
+    "dock": "left"
+  },
+  "collaboration_panel": {
+    "dock": "left"
+  },
+  "agent": {
+    "dock": "right",
+    "favorite_models": [],
+    "model_parameters": []
+  },
+  "git_panel": {
+    "dock": "left"
+  },
+  "session": {
+    "trust_all_worktrees": true
+  },
+  "agent_servers": {
+    "claude-acp": {
+      "type": "registry"
+    }
+  },
+  "base_keymap": "VSCode",
+  "file_scan_exclusions": ["**/.git", "**/.venv", "**/__pycache__", "**/.pytest_cache", "**/.ruff_cache", "**/*.egg-info"],
+  "theme_overrides": {
+    "Ayu Dark": {
+      "background.appearance": "blurred",
+      "background": "#06080b8c",
+      "editor.background": "#06080b8c",
+      "editor.gutter.background": "#06080b8c",
+      "editor.active_line.background": "#ffffff0a",
+      "editor.line_number": "#3f4654",
+      "editor.active_line_number": "#8b95a7",
+      "editor.indent_guide": "#ffffff0d",
+      "surface.background": "#06080b99",
+      "elevated_surface.background": "#0a0d12cc",
+      "panel.background": "#06080b99",
+      "title_bar.background": "#06080b99",
+      "title_bar.inactive_background": "#06080b99",
+      "tab_bar.background": "#06080b99",
+      "tab.active_background": "#06080b8c",
+      "tab.inactive_background": "#06080b99",
+      "toolbar.background": "#06080b8c",
+      "status_bar.background": "#06080b99",
+      "terminal.background": "#00000000",
+      "terminal.ansi.background": "#00000000",
+      "border": "#ffffff0f",
+      "border.variant": "#00000000",
+      "border.disabled": "#00000000",
+      "element.background": "#00000000",
+      "element.hover": "#ffffff0d",
+      "element.selected": "#ffffff14",
+      "ghost_element.hover": "#ffffff0d",
+      "ghost_element.selected": "#ffffff14",
+      "panel.focused_border": null,
+      "pane.focused_border": null
+    },
+    "Gruvbox Dark Hard": {
+      "background.appearance": "blurred",
+      "background": "#06080b8c",
+      "editor.background": "#06080b8c",
+      "editor.gutter.background": "#06080b8c",
+      "editor.active_line.background": "#ffffff0a",
+      "editor.line_number": "#3f4654",
+      "editor.active_line_number": "#8b95a7",
+      "editor.indent_guide": "#ffffff0d",
+      "surface.background": "#06080b99",
+      "elevated_surface.background": "#0a0d12cc",
+      "panel.background": "#06080b99",
+      "title_bar.background": "#06080b99",
+      "title_bar.inactive_background": "#06080b99",
+      "tab_bar.background": "#06080b99",
+      "tab.active_background": "#06080b8c",
+      "tab.inactive_background": "#06080b99",
+      "toolbar.background": "#06080b8c",
+      "status_bar.background": "#06080b99",
+      "terminal.background": "#00000000",
+      "terminal.ansi.background": "#00000000",
+      "border": "#ffffff0f",
+      "border.variant": "#00000000",
+      "border.disabled": "#00000000",
+      "element.background": "#00000000",
+      "element.hover": "#ffffff0d",
+      "element.selected": "#ffffff14",
+      "ghost_element.hover": "#ffffff0d",
+      "ghost_element.selected": "#ffffff14",
+      "panel.focused_border": null,
+      "pane.focused_border": null
+    }
+  },
+  "ui_font_size": 16,
+  "buffer_font_size": 15,
+  "theme": {
+    "mode": "dark",
+    "light": "Gruvbox Dark Hard",
+    "dark": "Ayu Dark",
+  },
+}
